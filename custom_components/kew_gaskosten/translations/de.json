@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "KEW Grundversorgung",
+        "description": "Wähle einen kumulativen Gaszähler (m³, kWh, Wh oder MWh) und den erwarteten Jahresverbrauch. Die Einheit wird automatisch erkannt.",
+        "data": {
+          "meter": "Gaszähler",
+          "annual_kwh": "Erwarteter Jahresverbrauch"
+        }
+      },
+      "factor": {
+        "title": "Gasvolumen umrechnen",
+        "description": "Bitte den Faktor deiner Gasrechnung eingeben: Brennwert × Zustandszahl. 10,5 ist nur ein Beispiel.",
+        "data": {
+          "factor": "Umrechnungsfaktor"
+        }
+      }
+    },
+    "error": {
+      "invalid_meter": "Wähle einen kumulativen Sensor mit m³, kWh, Wh oder MWh. Momentanwerte sind nicht geeignet."
+    },
+    "abort": {
+      "already_configured": "Dieser Zähler wurde bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Gaszähler und Tarifstufe ändern",
+        "description": "Ein neuer Zähler beginnt mit seinem aktuellen Stand. Bisherige Kosten bleiben erhalten.",
+        "data": {
+          "meter": "Gaszähler",
+          "annual_kwh": "Erwarteter Jahresverbrauch"
+        }
+      },
+      "factor": {
+        "title": "Umrechnungsfaktor ändern",
+        "description": "Brennwert × Zustandszahl laut Rechnung. Nur künftige Differenzen werden mit dem neuen Faktor berechnet.",
+        "data": {
+          "factor": "Umrechnungsfaktor"
+        }
+      }
+    },
+    "error": {
+      "invalid_meter": "Wähle einen kumulativen Sensor mit m³, kWh, Wh oder MWh."
+    }
+  }
+}

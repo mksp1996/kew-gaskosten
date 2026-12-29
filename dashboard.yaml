@@ -1,0 +1,21 @@
+type: entities
+title: KEW Gaskosten
+show_header_toggle: false
+entities:
+  - entity: sensor.kew_gaskosten_gaskosten_heute
+    name: Heute
+  - entity: sensor.kew_gaskosten_gaskosten_monat
+    name: Dieser Monat
+  - entity: sensor.kew_gaskosten_gaskosten_jahr
+    name: Dieses Jahr
+  - type: divider
+  - entity: sensor.kew_gaskosten_arbeitspreis
+    name: Arbeitspreis
+  - entity: sensor.kew_gaskosten_grundpreis_pro_monat
+    name: Grundpreis
+  - entity: sensor.kew_gaskosten_tarifstufe
+    name: Tarifstufe
+  - entity: sensor.kew_gaskosten_gasverbrauch_seit_einrichtung
+    name: Gasverbrauch seit Einrichtung
+  - entity: sensor.kew_gaskosten_preisstatus
+    name: Preisabruf

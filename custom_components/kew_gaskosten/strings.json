@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "KEW basic gas tariff",
+        "description": "Select a cumulative gas meter (m³, kWh, Wh or MWh) and your expected annual consumption. The unit is detected automatically.",
+        "data": {
+          "meter": "Gas meter",
+          "annual_kwh": "Expected annual consumption"
+        }
+      },
+      "factor": {
+        "title": "Convert gas volume",
+        "description": "Enter your bill's conversion factor: calorific value × correction factor. 10.5 is only an example.",
+        "data": {
+          "factor": "Conversion factor"
+        }
+      }
+    },
+    "error": {
+      "invalid_meter": "Select a cumulative sensor with m³, kWh, Wh or MWh; instantaneous measurements are not suitable."
+    },
+    "abort": {
+      "already_configured": "This meter is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Change meter and tariff tier",
+        "description": "A new meter starts at its current reading; accumulated costs are kept.",
+        "data": {
+          "meter": "Gas meter",
+          "annual_kwh": "Expected annual consumption"
+        }
+      },
+      "factor": {
+        "title": "Change conversion factor",
+        "description": "Use the factor from your bill. Only future increments use the new factor.",
+        "data": {
+          "factor": "Conversion factor"
+        }
+      }
+    },
+    "error": {
+      "invalid_meter": "Select a cumulative sensor with m³, kWh, Wh or MWh."
+    }
+  }
+}
